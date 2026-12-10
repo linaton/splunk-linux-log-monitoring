@@ -1,0 +1,8 @@
+Splunk Search:
+index=* | stats count by host 
+
+
+
+
+DESKTOP-EHE9TR5
+soclab
