@@ -1,1 +1,6 @@
 
+Splunk Search:
+index=* | stats count by host
+
+Observed Host:
+soclab
