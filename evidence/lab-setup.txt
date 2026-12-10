@@ -1,0 +1,7 @@
+Windows Host: 192.168.1.111
+Ubuntu VM(muliyo) 1: 192.168.1.131
+Ubuntu VM 2: 192.168.1.167
+
+SSH connectivity established.
+Splunk Universal Forwarder installed.
+Forwarding configured to port 9997.
