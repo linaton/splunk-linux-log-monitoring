@@ -1,16 +1,39 @@
-# SSH Brute Force Investigation
+# Linux SSH Monitoring Investigation
 
-## Alert Summary
+## Objective
 
-A Splunk detection identified multiple failed SSH authentication attempts originating from the same source IP address.
+Monitor SSH activity received from Linux systems into Splunk Enterprise.
 
-## Detection Query
+## Environment
 
-```spl
-index=* "Failed password"
-| rex "from (?<src_ip>\d+\.\d+\.\d+\.\d+)"
-| stats count by src_ip
-| where count >= 5
+- Windows Host: 192.168.1.111
+- Ubuntu Server: soclab (192.168.1.131)
+- Splunk Enterprise
+- Splunk Universal Forwarder
+
+## Validation
+
+The host "soclab" was successfully observed within Splunk searches.
+
+Connectivity to the receiving port (9997) was validated and data forwarding was confirmed.
+
+## Detection
+
+SSH authentication activity was monitored using Splunk searches.
+
+## Findings
+
+- SSH connectivity established
+- Linux logs forwarded successfully
+- Splunk receiving configured and operational
+
+## Skills Demonstrated
+
+- Linux Administration
+- Splunk Universal Forwarder Deployment
+- Log Collection
+- Host Monitoring
+- Security Operations
 ```
 
 ## Investigation
